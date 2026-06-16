@@ -1,0 +1,27 @@
+# Node dependencies
+node_modules/
+dist/
+dist-ssr/
+.env
+.env.*
+!.env.example
+
+# Python dependencies
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env/
+
+# Editor / System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
